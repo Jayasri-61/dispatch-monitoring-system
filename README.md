@@ -137,39 +137,6 @@ Backend:
 Database:
 • Microsoft SQL Server
 
-
-📸 SYSTEM OUTPUTS
-
-Dashboard Screenshot
-
-Inward Tapal Management
-
-(Add Screenshot Here)
-
-Add Inward Tapal
-
-(Add Screenshot Here)
-
-Outward Tapal Management
-
-(Add Screenshot Here)
-
-Add Outward Tapal
-
-(Add Screenshot Here)
-
-Tracking Module
-
-(Add Screenshot Here)
-
-Division Wise Access
-
-(Add Screenshot Here)
-
-Reports Dashboard
-
-(Add Screenshot Here)
-
 👩‍💻 DEVELOPED BY
 
 JAYASRI
